@@ -11,7 +11,8 @@ Built by Alia Sakr and team.
 - Strongest drivers of exam score: attendance and hours studied.
 
 ## Contents
+- [`Big Data Analysis - report.pdf`](Big%20Data%20Analysis%20-%20report.pdf) – full report (opens on GitHub)
 - `Big Data Analysis - dashboard.pbix` – open in Power BI Desktop
-- `Big Data Analysis - report.docx` – full report
+- `Big Data Analysis - report.docx` – the same report as a Word file
 
 **Data:** Kaggle – Student Performance Factors
